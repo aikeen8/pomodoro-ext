@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "pomodoro",
+  "version": "1.0",
+  "description": "a minimal pomodoro timer that runs in the background.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
